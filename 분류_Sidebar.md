@@ -1,7 +1,7 @@
 ## 소개
 - [Home](https://github.com/taco-official/klkl-server/wiki)
 
-## 개인 기록
+## 학습 기록
 - [🦭 [윤주] 나의 수영 기록](https://hamma-cediary.tistory.com/9)
 
 ## [상화] 개발 기록
